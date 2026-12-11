@@ -1,6 +1,6 @@
 // 웹책 오프라인 저장. 판 번호는 assemble.py가 index.html·version.json과 함께 찍는다.
 // 책 본문은 늘 인터넷에서 새로 받고, 인터넷이 없을 때만 저장본을 연다.
-const VERSION = 'first-edition-202612111843';
+const VERSION = 'first-edition-202612120018';
 const FONTS = 'capital-for-the-future-fonts';
 const CORE = ["./", "index.html", "manifest.json", "vendor/page-flip.browser.js", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "img/fig-6-1.png", "img/fig-6-2.png", "img/fig-7-1.png", "img/fig-7-2.png", "img/fig-7-3.png"];
 self.addEventListener('install', e => {
